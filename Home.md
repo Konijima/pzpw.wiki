@@ -19,7 +19,7 @@ npm install -g pzpw
 
 <br>
 
-# Branches Stable/Unstable
+# Stable/Unstable
 
 <br>
 
