@@ -58,21 +58,49 @@ You can switch back to `stable` branch using
 PZPW Template use a file named `pzpw-config.json` to configure each mods and workshop information.  
 > If you are using VSCode a json schema is included and configured by default to get auto-complete.
 
-### Copyright
+### - Mod Assets
+When adding a mod using the command `pzpw add` it will create an new asset directory for that mod.  
+> You can place all your assets (scripts text file, models, textures, packs, etc) files in there.
+
+### - Copyright
 You can add your copyright in `assets/copyright.txt`, the distribution compilation will prepend it at the top of each of your script.
 
-### Workshop description
+### - Workshop description
 You can set your workshop description in `assets/workshop/description.txt`, the workshop compilation will handle it automatically.
 
-### Workshop preview image
+### - Workshop preview image
 You can set your workshop preview image in `assets/workshop/preview.png`.
+
+<br>
+
+## Custom `cachedir`
+
+If you are using a custom Project Zomboid cachedir path you can set it using
+
+```
+> pzpw cachedir set D:/Zomboid
+```
+
+> Otherwise it will default to the vanilla path.
 
 <br>
 
 ## Compiling
 
+```
+> pzpw compile distribution
+```
+
+> Distribution compilation will copy the generated mod directories into your game cachedir mods/ directory.
+
 <br>
 
 ## Workshop
+
+```
+> pzpw compile workshop
+```
+
+> Worshop compilation will copy the generated workshop directory into your game cachedir workshop/ directory.
 
 <br>
