@@ -9,28 +9,61 @@ To use PZPW command-line you need these software installed on your machine.
 
 ## Install
 
+Install PZPW node module globally.
+
 ```
-npm install -g pzpw
+> npm install -g pzpw
 ```
 
 <br>
 
-# New Project
+## New Project
+
+Create a new Project Zomboid PipeWrench Mod anywhere you want in your computer.
+```
+> cd C:\My-PZPW-Mods
+> pzpw new
+```
+
+Open the new mod directory in your code editor.  
+I personally use https://code.visualstudio.com/
 
 <br>
 
-# Stable/Unstable
+## Stable/Unstable
+
+When preparing your mod for the next Project Zomboid patch, you can switch PipeWrench typing to the `unstable` branch using a single command.
+```
+> pzpw switch unstable
+```
+You can switch back to `stable` branch using
+```
+> pzpw switch stable
+```
 
 <br>
 
-# Configurations
+## Linking to a git repo
+
+1) Create a new git repo on Github.
+2) Copy the repo url ending with `.git`
+3) Run `pzpw git` command from the root of your new mod directory.
+4) Paste your `.git` repo url.
+5) Optionally, enter `yes` to push your first commit.
 
 <br>
 
-# Compiling
+## Configurations
+
+PZPW Template use a file named `pzpw-config.json` to configure each mods and workshop information.  
+> If you are using VSCode a json schema is included and configured by default to get auto-complete.
 
 <br>
 
-# Workshop
+## Compiling
+
+<br>
+
+## Workshop
 
 <br>
